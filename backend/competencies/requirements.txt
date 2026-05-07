@@ -1,0 +1,6 @@
+fastapi
+mangum
+psycopg[binary]
+pydantic[email]
+PyJWT
+uvicorn

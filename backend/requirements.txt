@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+psycopg[binary]
+pydantic[email]
+PyJWT
+python-dotenv
+pymongo
+
